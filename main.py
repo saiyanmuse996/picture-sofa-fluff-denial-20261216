@@ -1,4 +1,4 @@
-"""Sofa Fluff Denial: paw raised, heart covered, never seen it."""
+"""Sofa Fluff Denial: paw raised in oath, heart covered, never seen it."""
 
 import os
 import shutil
@@ -48,5 +48,5 @@ def testify():
 
 if __name__ == "__main__":
     where, size = testify()
-    # Fluff wig, sideways eyes, one paw swearing: the sofa did it itself.
+    # Fluff wig, sideways eyes, paw on heart: the sofa did it itself.
     print(where, size, "bytes: never seen it, not guilty")
